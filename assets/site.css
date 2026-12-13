@@ -433,3 +433,14 @@ a { color: inherit; text-decoration: none; }
   background: var(--bg); border: 1px solid var(--line); color: var(--accent); font-size: 0.85rem;
 }
 @media (max-width: 640px) { .path { grid-template-columns: 1fr; } .path li + li::before { content: "↓"; } }
+
+/* ---------- Today's visitors (header) ---------- */
+.visits {
+  display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 4px 0 2px;
+  font-size: 0.76rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+  color: rgba(255,255,255,0.62); white-space: nowrap; font-variant-numeric: tabular-nums;
+}
+.visits[hidden] { display: none; }
+.visits svg { width: 15px; height: 15px; }
+.visits-num { color: var(--accent); font-size: 0.86rem; letter-spacing: 0.02em; }
+@media (max-width: 900px) { .visits-label { display: none; } }

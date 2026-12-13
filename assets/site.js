@@ -169,3 +169,31 @@
     })
     .catch(() => {});
 })();
+
+/* ---------- Today's visitors (top right) ----------
+   Counter: Abacus (https://abacus.jasoncameron.dev), free, no account.
+   One counter per day in Korean time; each browser is counted once a day.
+   Local previews only read the number, so they never add to it. */
+(function () {
+  const box = document.querySelector(".visits");
+  if (!box) return;
+  const API = "https://abacus.jasoncameron.dev";
+  const NS = "rottenbutcher.github.io";
+  const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul" }).format(new Date()); // 2026-12-13
+  const key = "today-" + day.replace(/-/g, "");
+  const live = location.hostname === "rottenbutcher.github.io";
+
+  let counted = false;
+  try { counted = localStorage.getItem("visit-day") === day; } catch (e) {}
+  const action = live && !counted ? "hit" : "get";
+
+  fetch(`${API}/${action}/${NS}/${key}`, { cache: "no-store" })
+    .then((r) => (r.ok ? r.json() : r.status === 404 ? { value: 0 } : null))
+    .then((data) => {
+      if (!data || typeof data.value !== "number") return;
+      if (action === "hit") { try { localStorage.setItem("visit-day", day); } catch (e) {} }
+      box.querySelector(".visits-num").textContent = data.value.toLocaleString("en-US");
+      box.hidden = false;
+    })
+    .catch(() => {});
+})();
