@@ -118,6 +118,8 @@ old_followers = None
 if os.path.exists(OUT):
     with open(OUT, encoding="utf-8") as f:
         old_followers = json.load(f).get("followers")
+if followers is None and old_followers is not None:
+    followers = old_followers  # profile page could not be read this time: keep the last known count
 if old == games and old_followers == followers:
     print("No change")
     sys.exit(0)

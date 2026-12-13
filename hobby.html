@@ -49,16 +49,55 @@
     <div class="wrap">
       <p class="eyebrow"><span class="num">05</span> Junseo Lee</p>
       <h1>Hobby</h1>
-      <p class="sub">Side projects outside the lab — trading models and small games.</p>
+      <p class="sub">What I build outside the lab — research tools, trading models and small games.</p>
     </div>
   </section>
 
   <main class="content">
     <section class="section" id="hobby">
       <div class="wrap">
+        <h3 class="sub-title reveal">Side Projects</h3>
+
         <article class="feature reveal">
           <div>
-            <div class="meta">Side project · Since Aug. 2025</div>
+            <div class="meta">Since Dec. 2026 · Windows desktop app</div>
+            <h3>Read4Research</h3>
+            <p>A desktop library for reading papers properly for research. Organise papers into your own sections, write down each paper's contribution in plain words next to your own understanding, and build the reading order for a literature review.</p>
+            <ul>
+              <li><strong>Reading board</strong> — sections and subsections you define; mark each paper core, normal or reference; sort by your own order, by year or by importance; drag to move, Shift-drag to keep a paper in several sections.</li>
+              <li><strong>Notes that keep their history</strong> — key contribution, your takeaway and reading notes saved separately and automatically, with earlier versions kept.</li>
+              <li><strong>PDF to Markdown on your own PC</strong> — text extraction with PdfPig and Windows OCR for scanned pages; no paper is sent to an external AI service.</li>
+              <li><strong>Continue on any PC</strong> — keep the library folder in OneDrive and pick up where you left off; edits made on two PCs are merged.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">C#</span><span class="tag">WPF</span><span class="tag">.NET 10</span>
+              <span class="tag">PdfPig</span><span class="tag">Windows OCR</span>
+            </div>
+          </div>
+          <a class="pill" href="https://github.com/rottenbutcher/Read4Research" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+
+        <article class="feature reveal" style="margin-top:16px">
+          <div>
+            <div class="meta">Since Nov. 2026 · Open source</div>
+            <h3>EXFEM</h3>
+            <p>A GPU-accelerated nonlinear finite element analysis tool with an AI engineer. One JAX code base runs on CPU or GPU, with parametric CAD, a browser GUI, and Abaqus, Nastran and ANSYS decks in and out.</p>
+            <ul>
+              <li><strong>AI engineer</strong> — Claude or ChatGPT, connected over MCP, builds a part from a sentence or a drawing, then meshes, solves and checks it against the requirement.</li>
+              <li><strong>Validated</strong> — median error of 0.21% against published solutions over 14 plate, column, shell and solid benchmarks (Timoshenko, NAFEMS, MacNeal–Harder).</li>
+              <li><strong>Fast</strong> — release 0.3.1 runs 1.4–6.5× faster end to end than 0.3.0 on the same CPU, and the same code runs on NVIDIA CUDA and AMD ROCm GPUs.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">JAX</span><span class="tag">CUDA / ROCm</span>
+              <span class="tag">FEA</span><span class="tag">MCP</span>
+            </div>
+          </div>
+          <a class="pill" href="https://github.com/rottenbutcher/EXFEM" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+
+        <article class="feature reveal" style="margin-top:16px">
+          <div>
+            <div class="meta">Since Aug. 2025</div>
             <h3>Upbit LSTM Trader</h3>
             <p>An end-to-end crypto trading research pipeline for the top-5 KRW markets on Upbit. It collects 5-minute candles, trains a 2-layer LSTM on a local GPU (RTX 5060) to forecast 30-minute returns, and runs the exported ONNX model every five minutes on a free-tier Oracle Cloud CPU instance — in paper-trading mode by default.</p>
             <ul>
@@ -74,7 +113,9 @@
           </div>
           <a class="pill" href="https://github.com/rottenbutcher/upbit-lstm-trader" target="_blank" rel="noopener">View on GitHub</a>
         </article>
-        <article class="feature games-card reveal" style="margin-top:16px">
+        <h3 class="sub-title reveal">Entertaining</h3>
+
+        <article class="feature games-card reveal">
           <div>
             <div class="meta">Indie games · Since Feb. 2026 · itch.io</div>
             <h3>Small Indie Games</h3>
