@@ -197,3 +197,34 @@
     })
     .catch(() => {});
 })();
+
+/* ---------- Latest release version next to installer buttons ----------
+   Reads the GitHub releases API (no key) and shows e.g. "v2.3.0 · 69 MB".
+   Cached for an hour per browser; stays hidden if the request fails. */
+(function () {
+  const els = document.querySelectorAll(".dl-ver[data-release]");
+  if (!els.length) return;
+  const show = (el, rel) => {
+    if (!rel || !rel.tag) return;
+    const a = (rel.assets || []).find((x) => x.name === el.dataset.asset);
+    el.textContent = rel.tag + (a ? ` · ${Math.max(1, Math.round(a.size / 1048576))} MB` : "");
+    el.hidden = false;
+  };
+  els.forEach((el) => {
+    const repo = el.dataset.release;
+    const key = "rel:" + repo;
+    try {
+      const c = JSON.parse(sessionStorage.getItem(key) || "null");
+      if (c && Date.now() - c.t < 3600e3) { show(el, c.rel); return; }
+    } catch (e) {}
+    fetch(`https://api.github.com/repos/${repo}/releases/latest`, { headers: { Accept: "application/vnd.github+json" } })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (!d || !d.tag_name) return;
+        const rel = { tag: d.tag_name, assets: (d.assets || []).map((x) => ({ name: x.name, size: x.size })) };
+        try { sessionStorage.setItem(key, JSON.stringify({ t: Date.now(), rel })); } catch (e) {}
+        show(el, rel);
+      })
+      .catch(() => {});
+  });
+})();

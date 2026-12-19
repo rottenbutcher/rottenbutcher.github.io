@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Hobby · Junseo Lee</title>
-  <meta name="description" content="Junseo Lee — Hobby.">
+  <meta name="description" content="Junseo Lee · Hobby.">
   <meta name="theme-color" content="#050608">
   <meta property="og:title" content="Hobby · Junseo Lee">
-  <meta property="og:description" content="Junseo Lee — Hobby.">
+  <meta property="og:description" content="Junseo Lee · Hobby.">
   <meta property="og:image" content="https://rottenbutcher.github.io/assets/bg-poster.jpg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" as="image" href="assets/bg-poster.jpg">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="stylesheet" href="assets/site.css?v=20261213">
+  <link rel="stylesheet" href="assets/site.css?v=20261219">
 </head>
 <body data-page="hobby">
 
@@ -53,7 +53,7 @@
     <div class="wrap">
       <p class="eyebrow"><span class="num">05</span> Junseo Lee</p>
       <h1>Hobby</h1>
-      <p class="sub">What I build outside the lab — research tools, trading models and small games.</p>
+      <p class="sub">Software and games I build outside the lab.</p>
     </div>
   </section>
 
@@ -64,58 +64,85 @@
 
         <article class="feature reveal">
           <div>
-            <div class="meta">Since Dec. 2026 · Windows desktop app</div>
+            <div class="meta">Since Dec. 2026 · Windows app</div>
             <h3>Read4Research</h3>
-            <p>A desktop library for reading papers properly for research. Organise papers into your own sections, write down each paper's contribution in plain words next to your own understanding, and build the reading order for a literature review.</p>
+            <p>A paper library for literature reviews.</p>
             <ul>
-              <li><strong>Reading board</strong> — sections and subsections you define; mark each paper core, normal or reference; sort by your own order, by year or by importance; drag to move, Shift-drag to keep a paper in several sections.</li>
-              <li><strong>Notes that keep their history</strong> — key contribution, your takeaway and reading notes saved separately and automatically, with earlier versions kept.</li>
-              <li><strong>PDF to Markdown on your own PC</strong> — text extraction with PdfPig and Windows OCR for scanned pages; no paper is sent to an external AI service.</li>
-              <li><strong>Continue on any PC</strong> — keep the library folder in OneDrive and pick up where you left off; edits made on two PCs are merged.</li>
+              <li>Sort papers into your own sections and mark each as core, normal or reference.</li>
+              <li>Keep each paper's contribution, your takeaway and notes with images next to the PDF. Earlier versions are kept.</li>
+              <li>Converts PDFs to Markdown on your PC, with OCR for scanned pages. Nothing is sent to an outside AI service.</li>
             </ul>
             <div class="tags">
               <span class="tag">C#</span><span class="tag">WPF</span><span class="tag">.NET 10</span>
               <span class="tag">PdfPig</span><span class="tag">Windows OCR</span>
             </div>
           </div>
-          <a class="pill" href="https://github.com/rottenbutcher/Read4Research" target="_blank" rel="noopener">View on GitHub</a>
+          <div class="feature-actions">
+            <a class="pill solid" href="https://github.com/rottenbutcher/Read4Research/releases/latest/download/Read4Research-Setup-x64.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Windows installer</a>
+            <a class="pill" href="https://github.com/rottenbutcher/Read4Research" target="_blank" rel="noopener">GitHub</a>
+            <span class="dl-note"><span class="dl-ver" data-release="rottenbutcher/Read4Research" data-asset="Read4Research-Setup-x64.exe" hidden></span>Windows 10/11 · x64</span>
+          </div>
         </article>
 
         <article class="feature reveal" style="margin-top:16px">
           <div>
             <div class="meta">Since Nov. 2026 · Open source</div>
             <h3>EXFEM</h3>
-            <p>A GPU-accelerated nonlinear finite element analysis tool with an AI engineer. One JAX code base runs on CPU or GPU, with parametric CAD, a browser GUI, and Abaqus, Nastran and ANSYS decks in and out.</p>
+            <p>Nonlinear finite element solver in JAX that runs on CPU or GPU, with parametric CAD, a browser GUI and Abaqus, Nastran and ANSYS input/output.</p>
             <ul>
-              <li><strong>AI engineer</strong> — Claude or ChatGPT, connected over MCP, builds a part from a sentence or a drawing, then meshes, solves and checks it against the requirement.</li>
-              <li><strong>Validated</strong> — median error of 0.21% against published solutions over 14 plate, column, shell and solid benchmarks (Timoshenko, NAFEMS, MacNeal–Harder).</li>
-              <li><strong>Fast</strong> — release 0.3.1 runs 1.4–6.5× faster end to end than 0.3.0 on the same CPU, and the same code runs on NVIDIA CUDA and AMD ROCm GPUs.</li>
+              <li>An AI assistant (Claude or ChatGPT over MCP) builds a part from a sentence or a drawing, then meshes, solves and checks it.</li>
+              <li>0.21% median error against published solutions over 14 benchmarks (Timoshenko, NAFEMS, MacNeal–Harder).</li>
+              <li>v0.3.1 is 1.4–6.5× faster end to end than v0.3.0 on the same CPU. Also runs on NVIDIA CUDA and AMD ROCm.</li>
             </ul>
             <div class="tags">
               <span class="tag">Python</span><span class="tag">JAX</span><span class="tag">CUDA / ROCm</span>
               <span class="tag">FEA</span><span class="tag">MCP</span>
             </div>
           </div>
-          <a class="pill" href="https://github.com/rottenbutcher/EXFEM" target="_blank" rel="noopener">View on GitHub</a>
+          <div class="feature-actions">
+            <a class="pill solid" href="https://github.com/rottenbutcher/EXFEM/releases/latest/download/EXFEM-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Windows installer</a>
+            <a class="pill" href="https://github.com/rottenbutcher/EXFEM" target="_blank" rel="noopener">GitHub</a>
+            <span class="dl-note"><span class="dl-ver" data-release="rottenbutcher/EXFEM" data-asset="EXFEM-Setup.exe" hidden></span>Windows 10/11 · 64-bit · CPU</span>
+          </div>
         </article>
 
         <article class="feature reveal" style="margin-top:16px">
           <div>
-            <div class="meta">Since Aug. 2025</div>
-            <h3>Upbit LSTM Trader</h3>
-            <p>An end-to-end crypto trading research pipeline for the top-5 KRW markets on Upbit. It collects 5-minute candles, trains a 2-layer LSTM on a local GPU (RTX 5060) to forecast 30-minute returns, and runs the exported ONNX model every five minutes on a free-tier Oracle Cloud CPU instance — in paper-trading mode by default.</p>
+            <div class="meta">Since Dec. 2026 · Windows app</div>
+            <h3>StockAI</h3>
+            <p>US stock forecasting and paper trading. Trained on 20 years of S&amp;P 500 prices and 75 macro and market series to predict 5-day relative strength.</p>
             <ul>
-              <li><strong>Leakage-aware evaluation</strong> — chronological train / validation / test split with label purging at the boundaries; scalers and buy thresholds are fitted on past data only.</li>
-              <li><strong>Model comparison</strong> — a Gaussian HMM baseline evaluated against the LSTM on the same bars, trading costs and risk limits.</li>
-              <li><strong>Execution safeguards</strong> — performance gates before any live order, stop-loss / take-profit and drawdown limits, and duplicate-safe order handling.</li>
+              <li>Weekly automated research adopts a strategy only if it beats equal-weight holding on a locked one-year hold-out. None of 300 variants has passed yet, so it holds equal weight.</li>
+              <li>Drawdown guard (cash when SPY is below its 200-day average): max drawdown −43% → −20% over 2007–2026, annual return 18% → 13%.</li>
+              <li>Desktop app with portfolio, charts, macro indicators and a quick backtester.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">pandas</span>
+              <span class="tag">GitHub Actions</span>
+            </div>
+            <p class="note">Paper trading and research only. Not investment advice.</p>
+          </div>
+          <div class="feature-actions">
+            <a class="pill solid" href="https://github.com/rottenbutcher/24hTrade/releases/latest/download/StockAI-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Windows installer</a>
+            <a class="pill" href="https://github.com/rottenbutcher/24hTrade" target="_blank" rel="noopener">GitHub</a>
+            <span class="dl-note"><span class="dl-ver" data-release="rottenbutcher/24hTrade" data-asset="StockAI-Setup.exe" hidden></span>Windows 10/11 · 64-bit</span>
+          </div>
+        </article>
+
+        <article class="feature reveal" style="margin-top:16px">
+          <div>
+            <div class="meta">Aug. 2025</div>
+            <h3>Upbit LSTM Trader</h3>
+            <p>Crypto trading pipeline for the top 5 KRW markets on Upbit. A 2-layer LSTM trained on 5-minute candles forecasts 30-minute returns; the ONNX model runs every five minutes on a free Oracle Cloud instance, in paper-trading mode by default.</p>
+            <ul>
+              <li>Chronological split with label purging; scalers and thresholds fitted on past data only.</li>
+              <li>Compared with a Gaussian HMM baseline under the same costs and risk limits.</li>
             </ul>
             <div class="tags">
               <span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">LSTM</span>
-              <span class="tag">HMM</span><span class="tag">ONNX Runtime</span><span class="tag">Oracle Cloud</span>
+              <span class="tag">ONNX Runtime</span><span class="tag">Oracle Cloud</span>
             </div>
-            <p class="note">Built for learning and research — not investment advice.</p>
           </div>
-          <a class="pill" href="https://github.com/rottenbutcher/upbit-lstm-trader" target="_blank" rel="noopener">View on GitHub</a>
         </article>
         <h3 class="sub-title reveal">Entertaining</h3>
 
@@ -123,7 +150,7 @@
           <div>
             <div class="meta">Indie games · Since Feb. 2026 · itch.io</div>
             <h3>Small Indie Games</h3>
-            <p>In my spare time I make small, simple games — quick ideas built from start to finish — and publish them on itch.io.</p>
+            <p>Small games I make and publish on itch.io.</p>
             <p class="games-total" hidden></p>
             <div class="games">
               <a class="game" href="https://jslee777.itch.io/baseballife" target="_blank" rel="noopener">
@@ -132,7 +159,7 @@
                   <strong>BasebalLife</strong>
                   <span class="game-meta">Sports · Simulation · Download</span>
                   <span class="game-stats" data-itch-url="https://jslee777.itch.io/baseballife" hidden></span>
-                  <span class="game-desc">Live one ballplayer's whole career, from the draft to the Hall of Fame — with a pitch-by-pitch game engine, 40 unique ballparks, contracts, trades and free agency.</span>
+                  <span class="game-desc">A baseball career from the draft to the Hall of Fame, with a pitch-by-pitch engine, 40 ballparks, contracts and trades.</span>
                 </span>
               </a>
               <a class="game" href="https://jslee777.itch.io/cityconquer" target="_blank" rel="noopener">
@@ -141,7 +168,7 @@
                   <strong>Metropol Builder</strong>
                   <span class="game-meta">Strategy · Download</span>
                   <span class="game-stats" data-itch-url="https://jslee777.itch.io/cityconquer" hidden></span>
-                  <span class="game-desc">A 3D city builder for phones and PCs — shape your own map, grow a living city and govern it. Every four years, the citizens judge you at the ballot box.</span>
+                  <span class="game-desc">A 3D city builder for phones and PCs. Every four years, the citizens vote on you.</span>
                 </span>
               </a>
               <a class="game" href="https://jslee777.itch.io/unicorn-hunter" target="_blank" rel="noopener">
@@ -150,7 +177,7 @@
                   <strong>Unicorn Hunter</strong>
                   <span class="game-meta">Simulation · Strategy · Play in browser</span>
                   <span class="game-stats" data-itch-url="https://jslee777.itch.io/unicorn-hunter" hidden></span>
-                  <span class="game-desc">A venture capital simulator — read the pitch, dig for the truth, and back the next $1B company.</span>
+                  <span class="game-desc">A venture capital simulator: read pitches, check the facts, back the next $1B company.</span>
                 </span>
               </a>
               <a class="game" href="https://jslee777.itch.io/quad" target="_blank" rel="noopener">
@@ -159,7 +186,7 @@
                   <strong>QUADRIS</strong>
                   <span class="game-meta">Puzzle · Play in browser</span>
                   <span class="game-stats" data-itch-url="https://jslee777.itch.io/quad" hidden></span>
-                  <span class="game-desc">A 4-way puzzle where blocks fall from all four directions.</span>
+                  <span class="game-desc">A puzzle where blocks fall from all four directions.</span>
                 </span>
               </a>
             </div>
@@ -182,6 +209,6 @@
     </div>
   </footer>
 
-  <script src="assets/site.js?v=20261213"></script>
+  <script src="assets/site.js?v=20261219"></script>
 </body>
 </html>
